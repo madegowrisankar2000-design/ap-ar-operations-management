@@ -1,100 +1,148 @@
 # Accounts Payable & Accounts Receivable Operations Management
 
-## Project Overview
+## 1. Project Overview
 
-This project demonstrates an end-to-end Accounts Payable (AP) and Accounts Receivable (AR) operations workflow using Microsoft Excel and Power Query.
+This project demonstrates an integrated Accounts Payable (AP) and Accounts Receivable (AR) operations management workflow developed using Microsoft Excel and Power Query.
 
-It covers invoice processing, payment and receipt tracking, reconciliation, exception identification, data validation, operational analysis and management reporting.
+It covers invoice processing, payment and receipt tracking, reconciliation, exception management, operational analysis and management reporting.
 
-The project uses synthetic transaction data to demonstrate practical finance operations processes and internal control checks.
+The project uses synthetic financial data to demonstrate practical finance operations processes, transaction controls and reporting techniques.
 
-## Project Objectives
+## 2. Project Objectives
 
-- Organise and monitor supplier invoices and customer invoices.
-- Track outgoing payments and incoming receipts.
-- Perform AP and AR reconciliation.
-- Identify duplicate invoice references and other transaction exceptions.
-- Monitor outstanding balances and overdue items.
-- Support operational decision-making through analysis and a management dashboard.
+- Manage supplier and customer invoice records.
+- Track outgoing supplier payments and incoming customer receipts.
+- Reconcile invoices against their related payment and receipt transactions.
+- Identify duplicate references, unmatched transactions and data-quality issues.
+- Monitor outstanding balances and payment or receipt allocation.
+- Record and investigate operational exceptions.
+- Present key operational information through a management dashboard.
 
-## Tools & Technologies
+## 3. Tools and Technologies
 
 - Microsoft Excel
 - Power Query
-- Excel formulas and data validation
-- Pivot-based analysis and management reporting
+- Excel formulas
+- Data validation
+- Financial reconciliation and exception analysis
+- Management reporting and dashboard development
 
-## Project Structure
+## 4. Workbook Structure
+
+The workbook contains 15 worksheets organised into operational data, reconciliation, analysis, reporting and Power Query staging areas.
+
+### Operational Source Worksheets
 
 | Worksheet | Purpose |
 |---|---|
-| AP Invoice Register | Records and monitors supplier invoices |
-| AP Payment Log | Tracks supplier payments |
-| AR Invoice Register | Records and monitors customer invoices |
-| AR Receipt Log | Tracks customer receipts |
-| AP Reconciliation | Supports invoice and payment matching |
-| AR Reconciliation | Supports invoice and receipt matching |
-| AP Analysis | Provides Accounts Payable operational analysis |
-| AR Analysis | Provides Accounts Receivable operational analysis |
-| Exception Log | Records and tracks identified exceptions |
-| Management Dashboard | Presents key operational indicators |
-| Project Guide | Explains the workbook structure and workflow |
+| `AP Invoice Register` | Supplier invoice records and invoice details |
+| `AP Payment Log` | Supplier payment transactions and allocations |
+| `AR Invoice Register` | Customer invoice records and invoice details |
+| `AR Receipt Log` | Customer receipt transactions and allocations |
 
-Additional Power Query staging worksheets support the data preparation process.
+### Reconciliation Worksheets
 
-## Key Operational Controls
+| Worksheet | Purpose |
+|---|---|
+| `03_AP_Reconciliation` | Matches AP invoices against payment transactions and supports outstanding balance analysis |
+| `06_AR_Reconciliation` | Matches AR invoices against customer receipts and supports outstanding balance analysis |
 
-- Duplicate invoice-reference checks
-- Payment and receipt reconciliation
-- Missing reference identification
-- Invoice amount validation
-- Outstanding and overdue balance monitoring
-- Exception categorisation and investigation
-- Tracking of unresolved and resolved exceptions
+### Analysis and Exception Management
 
-## Key Areas Demonstrated
+| Worksheet | Purpose |
+|---|---|
+| `AP Analysis` | Accounts Payable operational analysis |
+| `AR Analysis` | Accounts Receivable operational analysis |
+| `Exception Log` | Records identified exceptions for investigation and tracking |
 
-**Accounts Payable**
-- Supplier invoice processing
-- Payment monitoring
+### Management Reporting
+
+| Worksheet | Purpose |
+|---|---|
+| `Management Dashboard` | Consolidated overview of AP and AR operational performance and key indicators |
+| `Project Guide` | Explains the workbook structure and how its components are used |
+
+### Power Query Staging Worksheets
+
+| Worksheet | Purpose |
+|---|---|
+| `PQ_Stage_01_AP_Inv` | AP invoice data staging |
+| `PQ_Stage_02_AP_Pay` | AP payment data staging |
+| `PQ_Stage_04_AR_Inv` | AR invoice data staging |
+| `PQ_Stage_05_AR_Rec` | AR receipt data staging |
+
+These staging worksheets support the data preparation and transformation workflow.
+
+## 5. Key Operational Processes
+
+### Accounts Payable
+
+- Supplier invoice registration
+- Invoice approval and status monitoring
+- Payment tracking and allocation
 - Invoice-to-payment reconciliation
-- Duplicate reference investigation
-- Outstanding payable analysis
+- Duplicate supplier invoice-reference checks
+- Outstanding payable monitoring
 
-**Accounts Receivable**
-- Customer invoice processing
-- Receipt monitoring
+### Accounts Receivable
+
+- Customer invoice registration
+- Invoice status monitoring
+- Customer receipt tracking and allocation
 - Invoice-to-receipt reconciliation
-- Outstanding receivable analysis
-- Overdue balance monitoring
+- Duplicate customer invoice-reference checks
+- Outstanding receivable monitoring
 
-**Management Reporting**
-- Operational KPI monitoring
-- AP and AR performance analysis
-- Exception tracking
-- Management dashboard reporting
+## 6. Exception Management and Controls
 
-## Screenshots
+The project incorporates operational checks designed to identify transactions requiring further investigation.
 
-Project screenshots will be available in the repository to demonstrate the management dashboard, AP and AR analysis, exception log and project guide.
+Examples include:
 
-## Project Data
+- Duplicate invoice references
+- Unmatched payment and receipt transactions
+- Missing invoice references
+- Negative or invalid invoice amounts
+- Payment and receipt allocation differences
+- Partial and split settlements
+- Outstanding invoice balances
+- Invoice approval and status exceptions
 
-All transaction records are synthetic and created for educational and portfolio demonstration purposes. They do not represent actual customers, suppliers, companies or financial transactions.
+Identified exceptions are recorded in the Exception Log to support investigation and follow-up.
 
-## Skills Demonstrated
+## 7. Management Dashboard and Analysis
+
+The management dashboard brings together key information from the AP and AR workflows.
+
+The analysis worksheets support the review of invoice populations, transaction allocations, outstanding balances and exceptions.
+
+The project demonstrates how operational data can be organised into useful management information for monitoring and decision-making.
+
+## 8. Dataset and Data Integrity
+
+The project uses synthetic supplier, customer, invoice, payment and receipt records.
+
+The data includes deliberately introduced exception scenarios to demonstrate reconciliation and control-monitoring procedures.
+
+All transaction information is fictional and intended for portfolio demonstration purposes.
+
+## 9. Skills Demonstrated
 
 - Accounts Payable Operations
 - Accounts Receivable Operations
-- Financial Reconciliation
-- Transaction Processing
-- Exception Management
-- Data Validation
-- Internal Control Monitoring
+- Invoice Processing
+- Payment and Receipt Reconciliation
+- Transaction Monitoring
+- Exception Investigation
+- Financial Data Validation
+- Operational Controls
 - Microsoft Excel
 - Power Query
-- Financial and Management Reporting
+- Management Information Reporting
+- Dashboard Development
 
-## Disclaimer
+## 10. Project Disclaimer
 
-This is an independent portfolio project developed to demonstrate practical finance operations, data management and reporting capabilities. It is not affiliated with any financial institution or commercial organisation.
+This is an independent portfolio project developed for learning and professional demonstration.
+
+All organisations, supplier names, customer names, identifiers and financial transactions are synthetic. The project is not affiliated with or representative of any actual financial institution or commercial organisation.
