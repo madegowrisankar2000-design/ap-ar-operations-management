@@ -1,4 +1,4 @@
-# Accounts Payable & Accounts Receivable Operations Management
+# Accounts Payable &amp; Accounts Receivable Operations Management
 
 ## 1. Project Overview
 
@@ -118,7 +118,31 @@ The analysis worksheets support the review of invoice populations, transaction a
 
 The project demonstrates how operational data can be organised into useful management information for monitoring and decision-making.
 
-## 8. Dataset and Data Integrity
+## 8. Screenshots
+
+The following screenshots illustrate key components of the workbook.
+
+### Management Dashboard
+
+![Management Dashboard showing consolidated AP and AR operational performance and key indicators](AP_AR_GitHub_Screenshots/01_Management_Dashboard.png)
+
+### Project Guide
+
+![Project Guide explaining the workbook structure and how its components are used](AP_AR_GitHub_Screenshots/02_Project_Guide.png)
+
+### Exception Log
+
+![Exception Log recording identified exceptions for investigation and tracking](AP_AR_GitHub_Screenshots/03_Exception_Log.png)
+
+### AP Analysis
+
+![Accounts Payable operational analysis worksheet](AP_AR_GitHub_Screenshots/04_AP_Analysis.png)
+
+### AR Analysis
+
+![Accounts Receivable operational analysis worksheet](AP_AR_GitHub_Screenshots/05_AR_Analysis.png)
+
+## 9. Dataset and Data Integrity
 
 The project uses synthetic supplier, customer, invoice, payment and receipt records.
 
@@ -126,7 +150,7 @@ The data includes deliberately introduced exception scenarios to demonstrate rec
 
 All transaction information is fictional and intended for portfolio demonstration purposes.
 
-## 9. Skills Demonstrated
+## 10. Skills Demonstrated
 
 - Accounts Payable Operations
 - Accounts Receivable Operations
@@ -141,7 +165,7 @@ All transaction information is fictional and intended for portfolio demonstratio
 - Management Information Reporting
 - Dashboard Development
 
-## 10. Project Disclaimer
+## 11. Project Disclaimer
 
 This is an independent portfolio project developed for learning and professional demonstration.
 
