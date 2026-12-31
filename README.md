@@ -1,4 +1,4 @@
-# Accounts Payable &amp; Accounts Receivable Operations Management
+# Accounts Payable & Accounts Receivable Operations Management
 
 ## 1. Project Overview
 
